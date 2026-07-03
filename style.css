@@ -1,0 +1,41 @@
+form{
+    background-color: blanchedalmond;
+    width:  400px;
+    padding: 30px;
+    border-radius: 8px;
+    margin-top: 120px;
+    margin-left: 400px;
+
+}
+.column{
+    display:  flex;
+    flex-direction:column
+}
+.column input{
+    height: 30px;
+}
+table{
+    background-color: aliceblue;
+    border-radius: 8px;
+    border-collapse: collapse;
+    width: 600px;
+    margin-left: 250px;
+    margin-top: 50px;
+}
+th, td {
+  border-bottom: 1px solid #ddd;
+}
+table, th, td {
+  border: 1px solid;
+}
+h1{
+    text-align: center;
+}
+.ajouter{
+    text-decoration: none;
+    background-color: darkslategray;
+    color: white;
+    margin-left: 250px;
+    border-radius: 8px;
+    padding: 10px;
+}
